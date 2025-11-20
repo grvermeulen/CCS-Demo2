@@ -196,10 +196,13 @@ input[type="text"]:focus {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
   gap: 2.5rem;
+  row-gap: 2.5rem;
   list-style: none;
   padding: 0;
-  margin: 3rem 0 0 0;
+  margin: 3rem auto 0 auto;
+  max-width: 800px;
 }
 .emoji-box {
   display: flex;

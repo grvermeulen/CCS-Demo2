@@ -2,6 +2,7 @@ const PRODUCTS = {
   apple: { name: "Apple", emoji: "🍏" },
   banana: { name: "Banana", emoji: "🍌" },
   lemon: { name: "Lemon", emoji: "🍋" },
+  jackfruit: { name: "Jackfruit", emoji: "🍈" },
 };
 
 const BUNDLES = {
@@ -20,10 +21,15 @@ const BUNDLES = {
     products: ["banana", "lemon"],
     emoji: "🍌🍋"
   },
+  jungle_jackfruit: {
+    name: "Jungle Jackfruit",
+    products: ["jackfruit", "banana"],
+    emoji: "🍈🍌"
+  },
   fruit_feast: {
     name: "Fruit Feast",
-    products: ["apple", "banana", "lemon"],
-    emoji: "🍏🍌🍋"
+    products: ["apple", "banana", "lemon", "jackfruit"],
+    emoji: "🍏🍌🍋🍈"
   }
 };
 

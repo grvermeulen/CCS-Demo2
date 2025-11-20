@@ -52,6 +52,24 @@ const FRUIT_FACTS = {
       "Supports skin health"
     ],
     season: "Peak season from November to March"
+  },
+  jackfruit: {
+    nutrition: {
+      calories: "155 kcal",
+      fiber: "3g",
+      vitamin_c: "23% DV"
+    },
+    facts: [
+      "Jackfruit is the largest tree-borne fruit in the world, weighing up to 40 kg",
+      "It is native to South and Southeast Asia but now grows in tropical climates globally",
+      "Its fibrous texture makes it a favorite plant-based meat alternative"
+    ],
+    benefits: [
+      "Packed with energy-supporting carbohydrates",
+      "Contains antioxidants like carotenoids and flavonoids",
+      "Provides magnesium and potassium for heart health"
+    ],
+    season: "Best enjoyed in late spring through summer"
   }
 };
 
